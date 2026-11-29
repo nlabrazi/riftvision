@@ -1,10 +1,72 @@
 # Changelog
 
 All notable changes to this project will be documented in this file.
-The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
+The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
 ## [Unreleased]
+
+## [v1.8.0] - 2026-11-26
+
+### Added
+
+- Adopt @nlabrazi/nuxt-layer for Umami analytics and /api/health
+
+## [v1.7.13] - 2026-11-24
+
+### Changed
+
+- Update dependencies and renovate config
+
+## [v1.7.12] - 2026-11-23
+
+### Changed
+
+- Include daily scanner sources in prod image to drop host npm ci
+
+## [v1.7.11] - 2026-11-23
+
+### Changed
+
+- Publish riftvision image to GHCR via dockerBuildAndPush
+
+## [v1.7.10] - 2026-11-22
+
+### Changed
+
+- Update vitest config with coverage settings
+- Update config-vitest and dependencies
+- Add comprehensive tests for riot client utility
+
+## [v1.7.9] - 2026-11-18
+
+### Changed
+
+- Add code coverage configuration and update gitignore
+
+## [v1.7.8] - 2026-11-16
+
+### Changed
+
+- Use imported icons instead of inline arrays
+
+## [v1.7.7] - 2026-11-15
+
+### Changed
+
+- Update fontawesome and vue-router dependencies
+- Update renovate configuration with npm registry
+- Remove renovate PR notification stage
+- Update dependencies and configuration files
+- Configure Renovate dependency updates
+
+## [v1.7.6] - 2026-11-09
+
+### Changed
+
+- Configure Renovate dependency updates
+
+## [v1.7.5] - 2026-11-09
 
 ### Daily Data Scan & Supervision Sentinel
 
@@ -15,6 +77,140 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - **Contrat Sentinel & VPS Debian 12** : Génération automatique du payload supervisé `/srv/apps/riftvision/sentinel/cron-status.json`.
 - **Commandes CLI autonomes** : `npm run scan:data` et `npm run scan:data:sentinel` (avec options `--dry-run`, `--json`, `--report`).
 - **Endpoints d'administration sécurisés** : `POST /api/admin/scan` et `GET /api/admin/scan` protégés par `NUXT_SCAN_SECRET`.
+
+## [v1.7.4] - 2026-11-05
+
+### Changed
+
+- Add agent any to docker production build stage
+
+## [v1.7.3] - 2026-11-05
+
+### Changed
+
+- Update dependencies and refactor import statements
+
+## [v1.7.2] - 2026-11-05
+
+### Changed
+
+- Clean up import statements and function signature formatting
+
+## [v1.7.1] - 2026-11-05
+
+### Fixed
+
+- Protect mutation endpoints and exclude env files in docker build
+
+## [v1.7.0] - 2026-11-04
+
+### Added
+
+- Add sentinel status payload with jobs and cron_jobs fields
+- Add environment variable support for scan data paths and update dependencies
+- Handle initial scan without false positives and improve diff computation
+
+## [v1.6.1] - 2026-11-03
+
+### Changed
+
+- Add game availability control for network resilience tests
+- Reorder build and e2e test stages in Jenkinsfile and update playwright config
+
+## [v1.6.0] - 2026-11-02
+
+### Added
+
+- Add daily data scan and supervision sentinel functionality
+- Add scan endpoint with authentication and sentinel integration
+- Add daily scan script with sentinel support
+- Implement scan engine with timeout and retry logic
+- Add heroes of the storm source adapter with patch notes and hero catalog
+- Add canonical hashing and snapshot storage utilities
+- Add game landing pages and e2e tests for all games
+- Add current set detection and API endpoint
+- Add ability media display with motion reduction support
+- Add champion abilities component with media support
+- Add wow specialization talents component and api integration
+- Ajout de la gestion des icônes de compétences avec validation et tri des objets TFT
+- Implement video playback with motion preference support and download availability check
+
+### Changed
+
+- Update documentation and add game routes
+- Replace collection heading with banner component
+
+## [v1.5.0] - 2026-10-31
+
+### Added
+
+- Add battlefield catalog and search functionality
+- Add patch notes fetching and caching with unit tests
+- Add Heroes of the Storm encyclopedia with search and hero details
+- Add patch note cards with image fallback and localized dates
+- Enhance item display with stats and summary
+- Add pagination to encyclopedia collections with unit tests
+- Add patch notes section with caching and search functionality
+- Add patch notes section with api and caching
+- Add patch notes section with api endpoint
+- Extend common search to WoW classes races and specializations
+- Extend common search to Valorant agents, weapons and maps
+- Add TFT champions, items and traits to encyclopedia search
+- Add specialization details and API endpoints for World of Warcraft classes
+- Add race catalog with faction filtering and class references
+- Add World of Warcraft Retail classes catalog with blizzard api integration
+- Add maps catalog with search and details
+- Add weapons catalog with search and details
+- Add agents catalog with search and details
+- Add champion ability API endpoint and client with caching
+- Add TFT items catalog with data dragon integration
+- Add TFT traits catalog with data dragon integration
+- Add TFT champions catalog with Data Dragon integration
+- Add patch notes section with caching and error handling
+- Add unified search across champions, items and runes
+- Add items and runes catalog with search and filters
+- Add champion search and filtering functionality
+- Add Data Dragon API endpoints and caching logic
+- Add League of Legends home page and update navigation links
+- Add genre filtering to game portal and update supported games
+- Add game portal component with league standby panel and e2e tests
+
+### Changed
+
+- Update roadmap and add league standby panel component
+
+## [v1.4.0] - 2026-10-14
+
+### Added
+
+- Persist match reports locally and build match history viewer
+- Position HUD alerts higher and add interactive drag-and-drop mode
+- Hide from taskbar and enrich notification tray menu with options and about dialog
+- Integrate post-game recap report and match conclusion flow
+- Integrate companion detection, direct installer download CTA, and product feature pillars
+- Integrate system tray, auto-open dashboard, and download endpoint
+- Configure nsis installer wizard with custom graphics and directory picker
+- Integrate electron companion status, packaging config, and dashboard controls
+- Implement configurable flash alert positions and interactive controls
+- Adjust post-respawn laner walking thresholds based on destroyed turrets
+- Implement post-death return-to-lane MIA detection and dynamic jungler alerts
+
+### Changed
+
+- Decouple overlay unit tests from gitignored dist-overlay directory
+- Clean up MatchHistoryModal component formatting
+- Remove external brand mentions and configure electron build flags
+- Update documentation for system tray, setup download, and post-game summary
+- Document in-game hud companion and packaging
+- Remove unused variables and normalize Vue lifecycle imports
+
+### Fixed
+
+- Keep live-toggle-button unconditionally rendered on standby screen
+- Extract inline event handlers in index.vue to resolve vue compiler expression parsing error
+- Update voidgrub spawn to 6:00 and refine objective respawn rules
+- Guarantee taskbar presence, bundle favicon resource, and add robust base64 tray fallback
+- Reset MIA timer on all item/ward/event activity and revoke queued MIA alerts on reappearance
 
 ## [1.3.0] - 2026-10-14
 
