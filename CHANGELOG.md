@@ -6,6 +6,10 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+### Fixed
+
+- Supply the npmrc build secret when Docker Compose installs dependencies from GitHub Packages.
+
 ## [v1.8.0] - 2026-11-26
 
 ### Added

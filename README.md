@@ -220,11 +220,15 @@ python3 scripts/import-hots-data.py path/to/heroes-data-no-maps.zip
 ### 🐳 Docker & VPS Deployment
 
 ```bash
-# Development container with host networking (reaches Windows LoL Live API via WSL2 mirrored mode)
-docker compose up --build
+# Development uses host networking to reach the Windows LoL Live API via WSL2 mirrored mode.
+# Build with GitHub Packages credentials from ~/.npmrc.
+# To use a different npmrc, export NPMRC_FILE with its absolute path.
+docker compose up --build -d
 
-# Refresh dependencies inside the dev container volume when package-lock.json changes
-docker compose exec app npm ci && docker compose restart app
+# After a lockfile change, refresh the existing node_modules volume.
+docker compose stop app
+docker compose run --rm --no-deps -v "${NPMRC_FILE:-$HOME/.npmrc}:/root/.npmrc:ro" app npm ci
+docker compose up --build -d app
 ```
 
 - The `Dockerfile` `prod` target builds the Nuxt SSR server and bundles `scripts/daily-scan.ts`, `server/`, and `shared/` so scheduled scans can execute inside the production container without host `npm ci`.
