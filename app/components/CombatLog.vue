@@ -168,10 +168,11 @@ h2 {
   align-items: center;
   gap: 9px;
   margin: 3px 0 0;
-  font-family: 'Cinzel', serif;
-  font-size: 16px;
-  font-weight: 600;
-  color: #e7e5dc;
+  font-family: 'Rajdhani', sans-serif;
+  font-size: 17px;
+  line-height: 1.2;
+  font-weight: 700;
+  color: #f5f8ff;
 }
 
 .live-label {
@@ -182,22 +183,22 @@ h2 {
   font-family: 'Rajdhani', sans-serif;
   font-size: 11px;
   letter-spacing: .04em;
-  color: #80bdb5;
+  color: #6ee7b7;
 }
 
 .live-label>span {
   width: 5px;
   height: 5px;
   border-radius: 50%;
-  background: #73c3ad;
+  background: #34d399;
 }
 
 .live-label.paused {
-  color: #9ba6b0;
+  color: #9baac4;
 }
 
 .live-label.paused>span {
-  background: #9ba6b0;
+  background: #9baac4;
 }
 
 .log-controls {
@@ -206,7 +207,7 @@ h2 {
   justify-content: space-between;
   gap: 12px;
   padding: 0 20px 13px;
-  border-bottom: 1px solid rgb(200 170 110 / 12%);
+  border-bottom: 1px solid rgba(112, 134, 248, 0.18);
 }
 
 .log-filters {
@@ -216,26 +217,26 @@ h2 {
 
 .log-filters button {
   border: 1px solid transparent;
-  border-radius: 4px;
+  border-radius: 5px;
   padding: 5px 10px;
-  color: #8d9eac;
+  color: #93a7c8;
   background: transparent;
   font-family: 'Rajdhani', sans-serif;
   font-size: 13px;
   font-weight: 600;
   cursor: pointer;
-  transition: background .15s, color .15s;
+  transition: background .15s, color .15s, border-color .15s;
 }
 
 .log-filters button:hover {
-  background: rgb(200 170 110 / 5%);
-  color: #e7dfd0;
+  background: rgba(112, 101, 247, 0.12);
+  color: #f5f8ff;
 }
 
 .log-filters button.active {
-  color: #d3bd8e;
-  background: rgb(200 170 110 / 9%);
-  border-color: rgb(200 170 110 / 22%);
+  color: #7dd3fc;
+  background: rgba(85, 211, 255, 0.12);
+  border-color: rgba(85, 211, 255, 0.36);
 }
 
 .log-search {
@@ -244,14 +245,15 @@ h2 {
   gap: 7px;
   width: 150px;
   min-width: 80px;
-  border: 1px solid #223340;
-  border-radius: 4px;
+  border: 1px solid rgba(112, 134, 248, 0.28);
+  border-radius: 5px;
   padding: 6px 8px;
-  color: #718999;
+  background: rgba(5, 12, 29, 0.72);
+  color: #8499b8;
 }
 
 .log-search:focus-within {
-  border-color: #c8aa6e;
+  border-color: #55d3ff;
 }
 
 .log-search input {
@@ -260,12 +262,12 @@ h2 {
   background: transparent;
   border: 0;
   outline: none;
-  color: #c6d4de;
+  color: #dbe6f7;
   font-size: 11px;
 }
 
 .log-search input::placeholder {
-  color: #708696;
+  color: #7e93b3;
 }
 
 .event-list {
@@ -274,7 +276,7 @@ h2 {
   height: 0;
   overflow-y: auto;
   scrollbar-width: thin;
-  scrollbar-color: #354652 transparent;
+  scrollbar-color: #273b64 transparent;
 }
 
 .event-list ol {
@@ -284,7 +286,7 @@ h2 {
 }
 
 .event-row {
-  --event-color: #d49ba7;
+  --event-color: #fb7185;
   display: grid;
   grid-template-columns: 38px 32px minmax(0, 1fr) 14px;
   align-items: center;
@@ -295,27 +297,27 @@ h2 {
   background: transparent;
   text-align: left;
   border: 0;
-  border-bottom: 1px solid rgb(200 170 110 / 6%);
+  border-bottom: 1px solid rgba(112, 134, 248, 0.1);
   border-left: 2px solid transparent;
   cursor: pointer;
   transition: background .15s;
 }
 
 .event-row:hover {
-  background: rgb(200 170 110 / 4%);
+  background: rgba(112, 101, 247, 0.08);
 }
 
 .event-row.selected {
-  border-left-color: #c8aa6e;
-  background: rgb(200 170 110 / 8%);
+  border-left-color: #55d3ff;
+  background: rgba(85, 211, 255, 0.1);
 }
 
 .event-row.items {
-  --event-color: #b3a3d4;
+  --event-color: #c084fc;
 }
 
 .event-row.objectives {
-  --event-color: #cbb27b;
+  --event-color: #f0c05a;
 }
 
 .event-row>time {
@@ -323,7 +325,7 @@ h2 {
   padding-top: 2px;
   font-family: 'Rajdhani', sans-serif;
   font-size: 12px;
-  color: #7b93a5;
+  color: #8499b8;
   font-variant-numeric: tabular-nums;
 }
 
@@ -334,9 +336,9 @@ h2 {
   width: 32px;
   height: 32px;
   overflow: hidden;
-  border: 1px solid rgb(200 170 110 / 20%);
-  border-radius: 4px;
-  background: #0e1a28;
+  border: 1px solid rgba(112, 134, 248, 0.28);
+  border-radius: 5px;
+  background: #071228;
   color: var(--event-color);
 }
 
@@ -375,27 +377,27 @@ h2 {
 }
 
 .event-team {
-  color: #8392a2;
+  color: #8ea3c4;
   font-weight: 400;
 }
 
 .team-blue .event-team {
-  color: #719da9;
+  color: #7dd3fc;
 }
 
 .team-red .event-team {
-  color: #b58292;
+  color: #fda4af;
 }
 
 .event-description {
   font-size: 12px;
   line-height: 1.5;
-  color: #ccd5de;
+  color: #d6e2f5;
   overflow-wrap: anywhere;
 }
 
 .event-arrow {
-  color: #405667;
+  color: #5c7094;
   opacity: 0;
 }
 
@@ -406,7 +408,7 @@ h2 {
 }
 
 .event-row.selected .event-arrow {
-  color: #c8aa6e;
+  color: #55d3ff;
 }
 
 .log-empty {
@@ -418,18 +420,18 @@ h2 {
   min-height: 210px;
   height: 100%;
   padding: 24px;
-  color: #607f90;
+  color: #6c80a1;
   text-align: center;
 }
 
 .log-empty strong {
-  color: #b1bec8;
+  color: #bfd0e8;
   font-size: 13px;
   font-weight: 500;
 }
 
 .log-empty p {
-  color: #8095a5;
+  color: #8499b8;
   font-size: 11px;
   line-height: 1.7;
   margin: 0;
@@ -440,8 +442,8 @@ h2 {
   justify-content: space-between;
   gap: 12px;
   padding: 10px 20px;
-  border-top: 1px solid rgb(200 170 110 / 10%);
-  color: #6f8799;
+  border-top: 1px solid rgba(112, 134, 248, 0.14);
+  color: #7e93b3;
   font-family: 'Rajdhani', sans-serif;
   font-size: 11px;
 }

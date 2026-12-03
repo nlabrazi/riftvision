@@ -70,10 +70,10 @@ import { icons } from '../utils/icons'
 <style scoped>
 .app-footer {
   width: 100%;
-  background: #040910;
-  border-top: 1px solid rgba(255, 255, 255, 0.06);
+  background: #030712;
+  border-top: 1px solid rgba(112, 134, 248, 0.16);
   padding: 14px 28px 16px;
-  color: #768492;
+  color: #7c90b0;
 }
 
 .footer-container {
@@ -111,7 +111,10 @@ import { icons } from '../utils/icons'
   font-weight: 700;
   font-size: 13px;
   letter-spacing: 0.14em;
-  color: #a28e67;
+  color: #7dd3fc;
+  background: linear-gradient(100deg, #55d3ff 0%, #818cf8 55%, #c084fc 100%);
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
 }
 
 .brand-sub {
@@ -119,11 +122,11 @@ import { icons } from '../utils/icons'
   font-size: 9px;
   font-weight: 600;
   letter-spacing: 0.08em;
-  color: #5d6d7e;
+  color: #667b9c;
 }
 
 .footer-dot {
-  color: #2a3744;
+  color: #2c3b59;
   font-size: 13px;
 }
 
@@ -132,23 +135,23 @@ import { icons } from '../utils/icons'
   align-items: center;
   gap: 5px;
   font-size: 11px;
-  color: #637383;
+  color: #6c80a1;
 }
 
 .creator-link {
-  color: #c8aa6e;
+  color: #7dd3fc;
   text-decoration: none;
   font-weight: 600;
   transition: color 0.15s ease;
 }
 
 .creator-link:hover {
-  color: #f0e6d2;
+  color: #c084fc;
   text-decoration: underline;
 }
 
 .creator-domain {
-  color: #7d8d9d;
+  color: #7e93b3;
   font-weight: 400;
 }
 
@@ -166,19 +169,19 @@ import { icons } from '../utils/icons'
   width: 32px;
   height: 32px;
   border-radius: 999px;
-  background: rgba(255, 255, 255, 0.05);
-  border: 1px solid rgba(255, 255, 255, 0.1);
-  color: #8c9bad;
+  background: rgba(112, 134, 248, 0.08);
+  border: 1px solid rgba(112, 134, 248, 0.22);
+  color: #93a7c8;
   text-decoration: none;
   transition: all 0.2s cubic-bezier(0.16, 1, 0.3, 1);
 }
 
 .social-link:hover {
-  background: rgba(200, 170, 110, 0.12);
-  border-color: rgba(200, 170, 110, 0.4);
-  color: #f0e6d2;
+  background: rgba(85, 211, 255, 0.14);
+  border-color: rgba(85, 211, 255, 0.52);
+  color: #f0f9ff;
   transform: translateY(-1px);
-  box-shadow: 0 0 12px rgba(200, 170, 110, 0.2);
+  box-shadow: 0 0 14px rgba(112, 101, 247, 0.28);
 }
 
 .fa-icon {
@@ -188,13 +191,13 @@ import { icons } from '../utils/icons'
 
 /* Legal Disclaimer */
 .footer-legal {
-  border-top: 1px solid rgba(255, 255, 255, 0.04);
+  border-top: 1px solid rgba(112, 134, 248, 0.1);
   padding-top: 8px;
 }
 
 .disclaimer-text {
   font: 10px/1.5 'Segoe UI', sans-serif;
-  color: #556473;
+  color: #5a6e8d;
   margin: 0;
   max-width: 960px;
 }

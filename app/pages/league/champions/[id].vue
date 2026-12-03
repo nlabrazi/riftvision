@@ -82,7 +82,7 @@ const roles: Record<string, string> = {
       <button v-if="error?.statusCode !== 404" type="button" class="rv-button" @click="refresh()">Réessayer</button>
     </div>
     <template v-else>
-      <section class="champion-hero" :style="{ backgroundImage: `linear-gradient(90deg, #07111df7 2%, #07111dd9 50%, #07111d55), url(https://ddragon.leagueoflegends.com/cdn/img/champion/splash/${data.data.id}_0.jpg)` }">
+      <section class="champion-hero" :style="{ backgroundImage: `linear-gradient(90deg, #040a18f7 2%, #040a18d9 50%, #040a1855), url(https://ddragon.leagueoflegends.com/cdn/img/champion/splash/${data.data.id}_0.jpg)` }">
         <div class="champion-hero__copy">
           <p class="encyclopedia-kicker">CHAMPION · LEAGUE OF LEGENDS</p>
           <h1>{{ data.data.name }}</h1>
@@ -118,25 +118,25 @@ const roles: Record<string, string> = {
 </template>
 
 <style scoped>
-.champion-hero { display: flex; align-items: end; min-height: 360px; margin-top: 22px; overflow: hidden; border: 1px solid #9e865134; border-radius: 7px; background-color: #101d2a; background-position: center 35%; background-size: cover; }
+.champion-hero { display: flex; align-items: end; min-height: 360px; margin-top: 22px; overflow: hidden; border: 1px solid rgba(112, 134, 248, 0.34); border-radius: 8px; background-color: #0a152b; background-position: center 35%; background-size: cover; }
 .champion-hero__copy { max-width: 580px; padding: clamp(26px, 4vw, 54px); }
-.champion-hero h1 { margin: 10px 0 3px; color: #f2f1ec; font: 700 clamp(44px, 6vw, 76px)/1 'Rajdhani', sans-serif; }
-.champion-hero__title { color: #e2ca98; font: 600 20px 'Rajdhani', sans-serif; }
+.champion-hero h1 { margin: 10px 0 3px; color: #f5f8ff; font: 700 clamp(44px, 6vw, 76px)/1 'Rajdhani', sans-serif; }
+.champion-hero__title { color: #7dd3fc; font: 600 20px 'Rajdhani', sans-serif; }
 .champion-roles { display: flex; flex-wrap: wrap; gap: 7px; margin-top: 20px; }
-.champion-roles span { padding: 5px 10px; border: 1px solid #c8aa6e60; border-radius: 3px; background: #101b24cc; color: #e4d2af; font: 700 12px 'Rajdhani', sans-serif; }
-.champion-version { margin-top: 18px; color: #c3cbd0; font: 600 12px 'Rajdhani', sans-serif; }
+.champion-roles span { padding: 5px 10px; border: 1px solid rgba(85, 211, 255, 0.45); border-radius: 4px; background: rgba(7, 15, 34, 0.84); color: #dbeafe; font: 700 12px 'Rajdhani', sans-serif; }
+.champion-version { margin-top: 18px; color: #9fb3d1; font: 600 12px 'Rajdhani', sans-serif; }
 .champion-detail-grid { display: grid; grid-template-columns: minmax(0, 1fr) minmax(230px, 320px); align-items: start; gap: 28px; }
 .detail-section { margin-top: 42px; }
-.detail-section h2, .stats-panel h2 { margin: 8px 0 18px; color: #f1f1ee; font: 700 29px/1.1 'Rajdhani', sans-serif; }
-.champion-story { max-width: 850px; color: #c0cbd4; line-height: 1.75; }
-.stats-panel { margin-top: 42px; padding: 22px; border: 1px solid #ffffff1a; border-radius: 6px; background: #0b1824; }
+.detail-section h2, .stats-panel h2 { margin: 8px 0 18px; color: #f5f8ff; font: 700 29px/1.1 'Rajdhani', sans-serif; }
+.champion-story { max-width: 850px; color: #c4d3e8; line-height: 1.75; }
+.stats-panel { margin-top: 42px; padding: 22px; border: 1px solid rgba(112, 134, 248, 0.24); border-radius: 8px; background: #0a152b; }
 .stats-panel h2 { font-size: 24px; }
 .stats-panel dl { margin: 0; }
-.stats-panel dl div { display: flex; justify-content: space-between; gap: 14px; padding: 10px 0; border-top: 1px solid #ffffff14; color: #becad3; }
+.stats-panel dl div { display: flex; justify-content: space-between; gap: 14px; padding: 10px 0; border-top: 1px solid rgba(112, 134, 248, 0.16); color: #b8c9e2; }
 .stats-panel dt { display: flex; align-items: center; gap: 9px; }
 .stats-panel dt img { width: 20px; height: 20px; object-fit: contain; }
-.stats-panel dd { margin: 0; color: #f0e6d2; font-weight: 600; }
-.stats-panel > p:last-child { color: #becad3; }
+.stats-panel dd { margin: 0; color: #55d3ff; font-weight: 700; }
+.stats-panel > p:last-child { color: #b8c9e2; }
 @media (max-width: 800px) { .champion-detail-grid { grid-template-columns: 1fr; gap: 0; } .stats-panel { margin-top: 28px; } }
 @media (max-width: 600px) { .champion-hero { min-height: 300px; background-position: 60% center; } .champion-hero__copy { padding: 26px; } }
 </style>

@@ -298,7 +298,7 @@ async function copySummary() {
   position: fixed;
   inset: 0;
   z-index: 10000;
-  background: rgba(3, 8, 14, 0.88);
+  background: rgba(3, 7, 18, 0.88);
   backdrop-filter: blur(10px);
   display: flex;
   align-items: center;
@@ -310,10 +310,10 @@ async function copySummary() {
 .post-game-card {
   width: 100%;
   max-width: 820px;
-  background: #060d15;
-  border: 1px solid #c8aa6e50;
-  border-radius: 8px;
-  box-shadow: 0 16px 48px rgba(0, 0, 0, 0.85);
+  background: linear-gradient(160deg, #0b1630, #050c1d);
+  border: 1px solid rgba(112, 134, 248, 0.38);
+  border-radius: 10px;
+  box-shadow: 0 20px 56px rgba(0, 0, 0, 0.85), 0 0 32px rgba(112, 101, 247, 0.16);
   overflow: hidden;
   animation: slideUp 0.3s cubic-bezier(0.16, 1, 0.3, 1);
   display: flex;
@@ -336,15 +336,15 @@ async function copySummary() {
   position: relative;
   padding: 36px 24px 28px;
   text-align: center;
-  border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+  border-bottom: 1px solid rgba(112, 134, 248, 0.22);
 }
 
 .post-game-hero--victory {
-  background: radial-gradient(ellipse at top, rgba(10, 200, 185, 0.25) 0%, rgba(6, 13, 21, 0.8) 70%);
+  background: radial-gradient(ellipse at top, rgba(52, 211, 153, 0.24) 0%, rgba(6, 13, 30, 0.86) 72%);
 }
 
 .post-game-hero--defeat {
-  background: radial-gradient(ellipse at top, rgba(232, 64, 87, 0.25) 0%, rgba(6, 13, 21, 0.8) 70%);
+  background: radial-gradient(ellipse at top, rgba(244, 63, 94, 0.24) 0%, rgba(6, 13, 30, 0.86) 72%);
 }
 
 .post-game-close-btn {
@@ -353,7 +353,7 @@ async function copySummary() {
   right: 14px;
   background: transparent;
   border: none;
-  color: #8c9bad;
+  color: #8ca0c0;
   cursor: pointer;
   padding: 6px;
   border-radius: 4px;
@@ -361,19 +361,19 @@ async function copySummary() {
 }
 
 .post-game-close-btn:hover {
-  color: #f0e6d2;
+  color: #f5f8ff;
 }
 
 .hero-badge {
   font: 700 11px/1 'Rajdhani', sans-serif;
   letter-spacing: 2.5px;
-  color: #c8aa6e;
+  color: #55d3ff;
   text-transform: uppercase;
   margin-bottom: 6px;
 }
 
 .hero-title {
-  font: 800 44px/1 'Cinzel', 'Rajdhani', serif;
+  font: 800 46px/1 'Rajdhani', 'Segoe UI', sans-serif;
   letter-spacing: 3px;
   margin: 0 0 12px;
   text-shadow: 0 0 24px currentColor;
@@ -393,7 +393,7 @@ async function copySummary() {
   justify-content: center;
   gap: 10px;
   font-size: 13px;
-  color: #97a6b7;
+  color: #9bb0ce;
 }
 
 /* Contenu */
@@ -408,9 +408,9 @@ async function copySummary() {
 
 /* Fiche Joueur */
 .player-recap-card {
-  background: rgba(10, 20, 32, 0.6);
-  border: 1px solid rgba(200, 170, 110, 0.2);
-  border-radius: 6px;
+  background: rgba(10, 21, 43, 0.72);
+  border: 1px solid rgba(112, 134, 248, 0.24);
+  border-radius: 8px;
   padding: 18px;
 }
 
@@ -431,7 +431,7 @@ async function copySummary() {
   width: 100%;
   height: 100%;
   border-radius: 50%;
-  border: 2px solid #c8aa6e;
+  border: 2px solid #55d3ff;
   object-fit: cover;
 }
 
@@ -439,14 +439,14 @@ async function copySummary() {
   position: absolute;
   bottom: -2px;
   right: -2px;
-  background: #060d15;
-  border: 1px solid #c8aa6e;
+  background: #060f22;
+  border: 1px solid #7065f7;
   border-radius: 50%;
   width: 20px;
   height: 20px;
   font: 700 11px/18px 'Rajdhani', sans-serif;
   text-align: center;
-  color: #f0e6d2;
+  color: #f5f8ff;
 }
 
 .player-identity {
@@ -455,12 +455,12 @@ async function copySummary() {
 
 .player-summoner {
   font: 700 17px/1.2 'Rajdhani', sans-serif;
-  color: #f0e6d2;
+  color: #f5f8ff;
 }
 
 .player-champion {
   font-size: 13px;
-  color: #c8aa6e;
+  color: #a5b4fc;
 }
 
 .player-badges {
@@ -476,23 +476,24 @@ async function copySummary() {
 }
 
 .rv-badge--gold {
-  background: rgba(200, 170, 110, 0.15);
-  border: 1px solid rgba(200, 170, 110, 0.4);
-  color: #f0e6d2;
+  background: rgba(112, 101, 247, 0.18);
+  border: 1px solid rgba(165, 180, 252, 0.42);
+  color: #e0e7ff;
 }
 
 .rv-badge--cyan {
-  background: rgba(10, 200, 185, 0.15);
-  border: 1px solid rgba(10, 200, 185, 0.4);
-  color: #38bdf8;
+  background: rgba(56, 189, 248, 0.15);
+  border: 1px solid rgba(85, 211, 255, 0.42);
+  color: #55d3ff;
 }
 
 .player-stats-grid {
   display: grid;
   grid-template-columns: repeat(4, 1fr);
   gap: 10px;
-  background: rgba(6, 13, 21, 0.5);
-  border-radius: 4px;
+  background: rgba(5, 11, 25, 0.65);
+  border: 1px solid rgba(112, 134, 248, 0.14);
+  border-radius: 6px;
   padding: 12px;
   margin-bottom: 14px;
 }
@@ -505,17 +506,17 @@ async function copySummary() {
 
 .stat-label {
   font-size: 11px;
-  color: #8c9bad;
+  color: #8ca0c0;
   text-transform: uppercase;
 }
 
 .stat-val {
   font: 700 16px/1.2 'Rajdhani', sans-serif;
-  color: #e4e8ed;
+  color: #eaf0fb;
 }
 
 .highlight-val {
-  color: #38bdf8;
+  color: #55d3ff;
   font-size: 18px;
 }
 
@@ -524,12 +525,12 @@ async function copySummary() {
   align-items: center;
   gap: 12px;
   padding-top: 8px;
-  border-top: 1px solid rgba(255, 255, 255, 0.05);
+  border-top: 1px solid rgba(112, 134, 248, 0.14);
 }
 
 .inventory-label {
   font-size: 12px;
-  color: #8c9bad;
+  color: #8ca0c0;
 }
 
 .inventory-slots {
@@ -541,8 +542,8 @@ async function copySummary() {
   width: 32px;
   height: 32px;
   border-radius: 4px;
-  background: rgba(0, 0, 0, 0.5);
-  border: 1px solid rgba(200, 170, 110, 0.25);
+  background: rgba(4, 10, 24, 0.72);
+  border: 1px solid rgba(112, 134, 248, 0.3);
   overflow: hidden;
   display: grid;
   place-items: center;
@@ -551,7 +552,7 @@ async function copySummary() {
 .inventory-slot--trinket {
   border-radius: 50%;
   margin-left: 6px;
-  border-color: rgba(56, 189, 248, 0.35);
+  border-color: rgba(85, 211, 255, 0.42);
 }
 
 .inventory-slot--empty {
@@ -566,9 +567,9 @@ async function copySummary() {
 
 /* Comparatif Équipes */
 .team-comparison-card {
-  background: rgba(10, 20, 32, 0.6);
-  border: 1px solid rgba(200, 170, 110, 0.2);
-  border-radius: 6px;
+  background: rgba(10, 21, 43, 0.72);
+  border: 1px solid rgba(112, 134, 248, 0.24);
+  border-radius: 8px;
   padding: 18px;
 }
 
@@ -580,11 +581,11 @@ async function copySummary() {
   letter-spacing: 1px;
   margin-bottom: 12px;
   padding-bottom: 8px;
-  border-bottom: 1px solid rgba(255, 255, 255, 0.06);
+  border-bottom: 1px solid rgba(112, 134, 248, 0.16);
 }
 
 .comparison-center-title {
-  color: #8c9bad;
+  color: #8ca0c0;
   font-size: 11px;
 }
 
@@ -600,12 +601,12 @@ async function copySummary() {
   align-items: center;
   padding: 4px 8px;
   border-radius: 4px;
-  background: rgba(6, 13, 21, 0.3);
+  background: rgba(5, 11, 25, 0.45);
 }
 
 .stat-name {
   font-size: 12px;
-  color: #8c9bad;
+  color: #93a7c5;
   display: inline-flex;
   align-items: center;
   gap: 6px;
@@ -626,19 +627,19 @@ async function copySummary() {
 
 .text-blue { color: #38bdf8; }
 .text-red { color: #f87171; }
-.text-gold { color: #eab308; }
+.text-gold { color: #f0c05a; }
 
 /* Highlights */
 .highlights-card {
-  background: rgba(10, 20, 32, 0.4);
-  border: 1px solid rgba(200, 170, 110, 0.15);
-  border-radius: 6px;
+  background: rgba(10, 21, 43, 0.52);
+  border: 1px solid rgba(112, 134, 248, 0.2);
+  border-radius: 8px;
   padding: 14px 18px;
 }
 
 .highlights-card h4 {
-  font: 600 14px 'Rajdhani', sans-serif;
-  color: #c8aa6e;
+  font: 700 14px 'Rajdhani', sans-serif;
+  color: #55d3ff;
   margin: 0 0 10px;
   display: flex;
   align-items: center;
@@ -656,32 +657,32 @@ async function copySummary() {
   align-items: center;
   gap: 10px;
   font-size: 12px;
-  padding: 4px 6px;
-  border-radius: 3px;
-  background: rgba(6, 13, 21, 0.4);
+  padding: 5px 8px;
+  border-radius: 4px;
+  background: rgba(5, 11, 25, 0.55);
 }
 
 .highlight-time {
-  color: #c8aa6e;
+  color: #a5b4fc;
   font-family: monospace;
   font-size: 11px;
 }
 
 .highlight-title {
-  color: #f0e6d2;
+  color: #f5f8ff;
   font-weight: 600;
 }
 
 .highlight-sub {
-  color: #8c9bad;
+  color: #8ca0c0;
   margin-left: auto;
 }
 
 /* Footer */
 .post-game-footer {
   padding: 16px 24px;
-  border-top: 1px solid rgba(255, 255, 255, 0.08);
-  background: rgba(6, 13, 21, 0.6);
+  border-top: 1px solid rgba(112, 134, 248, 0.18);
+  background: rgba(5, 11, 25, 0.72);
   display: flex;
   justify-content: flex-end;
   gap: 12px;

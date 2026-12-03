@@ -75,6 +75,6 @@ const selectedDemo = computed(() => demoTypes.find((demo) => demo.id === selecte
 
 <style scoped>
 .alert-tester { display: flex; align-items: center; flex-wrap: wrap; gap: 12px; padding: 16px 0; }
-label { color: #b6c0cb; font-size: 13px; }
-select { max-width: 100%; padding: 8px 12px; border: 1px solid #26333f; border-radius: 4px; background: #101a25; color: #e4e8ed; }
+label { color: #b2c3dc; font-size: 13px; }
+select { max-width: 100%; padding: 8px 12px; border: 1px solid rgba(112, 134, 248, 0.34); border-radius: 6px; background: #0d1a33; color: #eaf0fb; }
 </style>

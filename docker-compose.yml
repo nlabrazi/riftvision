@@ -4,6 +4,8 @@ services:
       context: .
       dockerfile: Dockerfile
       target: dev
+      secrets:
+        - npmrc
     container_name: riftvision-app
     restart: unless-stopped
     # Docker Engine dans WSL2 en mode mirrored : accès au localhost Windows.
@@ -20,6 +22,10 @@ services:
       - node_modules:/app/node_modules
       - nuxt_dev:/app/.nuxt
     command: ["npm", "run", "dev", "--", "--host", "0.0.0.0", "--port", "3000"]
+
+secrets:
+  npmrc:
+    file: "${NPMRC_FILE:-${HOME}/.npmrc}"
 
 volumes:
   node_modules:

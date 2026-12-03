@@ -26,12 +26,12 @@ function selectPage(event: Event) {
 </template>
 
 <style scoped>
-.results-pagination { display: flex; align-items: center; justify-content: center; flex-wrap: wrap; gap: 12px; margin-top: 24px; color: #c5d0d8; font: 600 15px 'Rajdhani', sans-serif; }
+.results-pagination { display: flex; align-items: center; justify-content: center; flex-wrap: wrap; gap: 12px; margin-top: 24px; color: #bfd0e8; font: 600 15px 'Rajdhani', sans-serif; }
 .results-pagination label { display: flex; align-items: center; gap: 8px; }
-.results-pagination select { min-height: 42px; padding: 8px; border: 1px solid #6d603f; border-radius: 4px; background: #102131; color: #e6d5ad; font: inherit; }
-.results-pagination select:focus-visible { outline: 2px solid #dfc58d; outline-offset: 2px; }
-.results-pagination button { min-height: 42px; padding: 8px 16px; border: 1px solid #6d603f; border-radius: 4px; background: #102131; color: #e6d5ad; font: inherit; cursor: pointer; }
-.results-pagination button:hover:not(:disabled), .results-pagination button:focus-visible { border-color: #dfc58d; background: #1b3041; }
-.results-pagination button:focus-visible { outline: 2px solid #dfc58d; outline-offset: 2px; }
+.results-pagination select { min-height: 42px; padding: 8px; border: 1px solid rgba(112, 134, 248, 0.4); border-radius: 6px; background: #0c1934; color: #dbeafe; font: inherit; }
+.results-pagination select:focus-visible { outline: 2px solid #55d3ff; outline-offset: 2px; }
+.results-pagination button { min-height: 42px; padding: 8px 16px; border: 1px solid rgba(112, 134, 248, 0.4); border-radius: 6px; background: #0c1934; color: #dbeafe; font: inherit; cursor: pointer; }
+.results-pagination button:hover:not(:disabled), .results-pagination button:focus-visible { border-color: #55d3ff; background: #14274e; color: #ffffff; }
+.results-pagination button:focus-visible { outline: 2px solid #55d3ff; outline-offset: 2px; }
 .results-pagination button:disabled { opacity: .45; cursor: default; }
 </style>

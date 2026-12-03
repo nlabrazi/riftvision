@@ -120,16 +120,16 @@ function formatRemaining(camp: NeutralCamp): string {
   display: flex;
   align-items: center;
   justify-content: space-between;
-  border-bottom: 1px solid rgb(200 170 110 / 12%);
+  border-bottom: 1px solid rgba(112, 134, 248, 0.18);
   padding-bottom: 10px;
 }
 
 .header-title h3 {
   margin: 2px 0 0;
-  font-family: 'Cinzel', serif;
-  font-size: 15px;
-  font-weight: 600;
-  color: #e7e5dc;
+  font-family: 'Rajdhani', sans-serif;
+  font-size: 17px;
+  font-weight: 700;
+  color: #f5f8ff;
 }
 
 .timers-clock {
@@ -140,7 +140,7 @@ function formatRemaining(camp: NeutralCamp): string {
   font-size: 13px;
   font-weight: 700;
   letter-spacing: 0.05em;
-  color: #c8aa6e;
+  color: #55d3ff;
 }
 
 .camps-grid {
@@ -154,20 +154,20 @@ function formatRemaining(camp: NeutralCamp): string {
   align-items: center;
   gap: 12px;
   padding: 10px 12px;
-  border-radius: 6px;
-  background: rgb(13 22 31 / 70%);
-  border: 1px solid rgb(200 170 110 / 12%);
+  border-radius: 7px;
+  background: rgba(8, 17, 36, 0.8);
+  border: 1px solid rgba(112, 134, 248, 0.18);
   transition: border-color 0.2s, background 0.2s;
 }
 
 .camp-card.is-alive {
-  border-color: rgb(74 222 128 / 30%);
-  background: rgb(20 38 30 / 60%);
+  border-color: rgb(52 211 153 / 36%);
+  background: rgb(11 36 32 / 65%);
 }
 
 .camp-card.is-imminent {
   border-color: rgb(249 115 22 / 50%);
-  background: rgb(40 25 15 / 60%);
+  background: rgb(42 22 18 / 65%);
   animation: pulse-border 2s infinite ease-in-out;
 }
 
@@ -184,8 +184,8 @@ function formatRemaining(camp: NeutralCamp): string {
   display: grid;
   place-items: center;
   border-radius: 50%;
-  background: rgb(8 13 18 / 80%);
-  border: 1px solid rgb(200 170 110 / 25%);
+  background: rgba(5, 11, 25, 0.88);
+  border: 1px solid rgba(112, 134, 248, 0.34);
 }
 
 .camp-icon {
@@ -201,7 +201,7 @@ function formatRemaining(camp: NeutralCamp): string {
   width: 10px;
   height: 10px;
   border-radius: 50%;
-  border: 2px solid #080d12;
+  border: 2px solid #050c1d;
 }
 
 .camp-info {
@@ -218,10 +218,10 @@ function formatRemaining(camp: NeutralCamp): string {
 
 .camp-name-row h4 {
   margin: 0;
-  font-family: 'Cinzel', serif;
-  font-size: 13px;
-  font-weight: 600;
-  color: #f1ede2;
+  font-family: 'Rajdhani', sans-serif;
+  font-size: 14px;
+  font-weight: 700;
+  color: #f5f8ff;
   white-space: nowrap;
   overflow: hidden;
   text-overflow: ellipsis;
@@ -252,9 +252,9 @@ function formatRemaining(camp: NeutralCamp): string {
 }
 
 .badge-spawning {
-  background: rgb(59 130 246 / 15%);
-  color: #93c5fd;
-  border: 1px solid rgb(59 130 246 / 30%);
+  background: rgba(99, 102, 241, 0.2);
+  color: #a5b4fc;
+  border: 1px solid rgba(129, 140, 248, 0.38);
 }
 
 .badge-despawned {
@@ -272,7 +272,7 @@ function formatRemaining(camp: NeutralCamp): string {
   margin: 3px 0 0;
   font-family: 'Rajdhani', sans-serif;
   font-size: 11px;
-  color: #9aa7b2;
+  color: #9cb0ce;
 }
 
 .text-imminent {
@@ -281,7 +281,7 @@ function formatRemaining(camp: NeutralCamp): string {
 }
 
 .kill-tag {
-  color: #c8aa6e;
+  color: #a5b4fc;
 }
 
 .buffs-strip {
@@ -291,7 +291,7 @@ function formatRemaining(camp: NeutralCamp): string {
   flex-wrap: wrap;
   gap: 8px;
   padding-top: 8px;
-  border-top: 1px dashed rgb(200 170 110 / 10%);
+  border-top: 1px dashed rgba(112, 134, 248, 0.18);
 }
 
 .buff-item {
@@ -300,7 +300,7 @@ function formatRemaining(camp: NeutralCamp): string {
   gap: 6px;
   font-family: 'Rajdhani', sans-serif;
   font-size: 11px;
-  color: #8c9ba5;
+  color: #8ea3c4;
 }
 
 .buff-dot {
@@ -319,7 +319,7 @@ function formatRemaining(camp: NeutralCamp): string {
 }
 
 .buff-status {
-  color: #c8aa6e;
+  color: #7dd3fc;
   font-weight: 600;
 }
 </style>

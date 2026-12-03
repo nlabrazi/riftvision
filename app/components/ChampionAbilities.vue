@@ -90,20 +90,20 @@ watch(
 </template>
 
 <style scoped>
-.champion-abilities { padding: 22px; border: 1px solid #c8aa6e33; border-radius: 7px; background: linear-gradient(135deg, #152636, #091521); }
+.champion-abilities { padding: 22px; border: 1px solid rgba(112, 134, 248, 0.3); border-radius: 8px; background: linear-gradient(135deg, #101f40, #071024); }
 .ability-picker { display: flex; flex-wrap: wrap; gap: 10px; }
-.ability-picker__button { display: grid; justify-items: center; gap: 5px; min-width: 64px; padding: 7px; border: 1px solid #ffffff1c; border-radius: 5px; background: #0a1725; color: #b9c9d2; font: 700 12px 'Rajdhani', sans-serif; cursor: pointer; }
-.ability-picker__button:hover, .ability-picker__button:focus-visible, .ability-picker__button[aria-pressed="true"] { border-color: #dbbd78; color: #f1d99e; background: #253447; }
+.ability-picker__button { display: grid; justify-items: center; gap: 5px; min-width: 64px; padding: 7px; border: 1px solid rgba(112, 134, 248, 0.24); border-radius: 6px; background: #060e20; color: #a8bbd6; font: 700 12px 'Rajdhani', sans-serif; cursor: pointer; }
+.ability-picker__button:hover, .ability-picker__button:focus-visible, .ability-picker__button[aria-pressed="true"] { border-color: #55d3ff; color: #f5f8ff; background: #142852; }
 .ability-picker__button img { width: 48px; height: 48px; border-radius: 3px; object-fit: cover; }
 .ability-view { display: grid; grid-template-columns: minmax(180px, .8fr) minmax(0, 1.2fr); align-items: center; gap: 24px; margin-top: 22px; }
 .ability-view__copy { min-width: 0; }
-.ability-view__copy h3 { margin: 7px 0 10px; color: #f3eee3; font: 700 25px/1.1 'Rajdhani', sans-serif; }
-.ability-view__copy p:not(.ability-view__key) { margin: 0; color: #c4d0d8; line-height: 1.65; }
-.ability-view__key { margin: 0; color: #d8bb7c; font: 700 11px 'Rajdhani', sans-serif; letter-spacing: .12em; }
-.ability-view__media { overflow: hidden; aspect-ratio: 16 / 9; border: 1px solid #c8aa6e44; border-radius: 6px; background: #07111b; }
+.ability-view__copy h3 { margin: 7px 0 10px; color: #f5f8ff; font: 700 25px/1.1 'Rajdhani', sans-serif; }
+.ability-view__copy p:not(.ability-view__key) { margin: 0; color: #c4d3e8; line-height: 1.65; }
+.ability-view__key { margin: 0; color: #55d3ff; font: 700 11px 'Rajdhani', sans-serif; letter-spacing: .12em; }
+.ability-view__media { overflow: hidden; aspect-ratio: 16 / 9; border: 1px solid rgba(112, 134, 248, 0.34); border-radius: 6px; background: #050c1d; }
 .ability-view__media video { display: block; width: 100%; height: 100%; object-fit: contain; }
-.ability-view__fallback { display: flex; align-items: center; justify-content: center; flex-direction: column; gap: 10px; width: 100%; height: 100%; color: #b8c7d0; font-size: 13px; }
-.ability-view__fallback img { width: 52px; height: 52px; border: 1px solid #c8aa6e55; border-radius: 5px; }
+.ability-view__fallback { display: flex; align-items: center; justify-content: center; flex-direction: column; gap: 10px; width: 100%; height: 100%; color: #a8bbd6; font-size: 13px; }
+.ability-view__fallback img { width: 52px; height: 52px; border: 1px solid rgba(85, 211, 255, 0.45); border-radius: 5px; }
 .ability-view__fallback p { margin: 0; }
 @media (max-width: 700px) { .ability-view { grid-template-columns: 1fr; gap: 18px; } .ability-view__media { grid-row: 1; } }
 @media (max-width: 400px) { .champion-abilities { padding: 16px; } .ability-picker { gap: 5px; } .ability-picker__button { min-width: 52px; padding: 5px; } .ability-picker__button img { width: 40px; height: 40px; } }

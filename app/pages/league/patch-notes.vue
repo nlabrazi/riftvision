@@ -44,14 +44,14 @@ const { page, pageCount, start, end } = usePagination(
 </template>
 
 <style scoped>
-.patch-source, .patch-fallback { color: #dfc58d; font: 700 14px 'Rajdhani', sans-serif; text-decoration: none; }
+.patch-source, .patch-fallback { color: #55d3ff; font: 700 14px 'Rajdhani', sans-serif; text-decoration: none; }
 .patch-source:hover, .patch-fallback:hover { text-decoration: underline; }
 .patch-fallback { display: inline-block; margin-left: 16px; }
-.patch-toolbar { display: flex; flex-direction: column; gap: 8px; padding: 18px; border: 1px solid #ffffff19; border-radius: 6px; background: #0c1824; }
-.patch-toolbar label { color: #c5d0d8; font: 600 13px 'Rajdhani', sans-serif; }
-.patch-toolbar input { width: min(100%, 440px); min-height: 42px; padding: 9px 12px; border: 1px solid #394957; border-radius: 4px; background: #07111b; color: #edf0f4; font: 14px 'Segoe UI', sans-serif; }
-.patch-toolbar input::placeholder { color: #9caab5; }
-.patch-count { margin: 22px 0 12px; color: #aebbc8; font: 600 13px 'Rajdhani', sans-serif; }
+.patch-toolbar { display: flex; flex-direction: column; gap: 8px; padding: 18px; border: 1px solid rgba(112, 134, 248, 0.24); border-radius: 8px; background: #0a152b; }
+.patch-toolbar label { color: #c4d3e8; font: 600 13px 'Rajdhani', sans-serif; }
+.patch-toolbar input { width: min(100%, 440px); min-height: 42px; padding: 9px 12px; border: 1px solid rgba(112, 134, 248, 0.34); border-radius: 6px; background: #060e20; color: #eaf0fb; font: 14px 'Segoe UI', sans-serif; }
+.patch-toolbar input::placeholder { color: #8da2c2; }
+.patch-count { margin: 22px 0 12px; color: #9ab0ce; font: 600 13px 'Rajdhani', sans-serif; }
 .patch-list { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 360px), 1fr)); gap: 18px; align-items: stretch; }
 @media (max-width: 600px) { .patch-fallback { display: block; margin: 16px 0 0; } }
 </style>

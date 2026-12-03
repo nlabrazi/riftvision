@@ -133,12 +133,12 @@ const emit = defineEmits<{
 }
 
 .history-icon {
-  color: #c8aa6e;
+  color: #55d3ff;
 }
 
 .history-subtitle {
   font-size: 12px;
-  color: #94a3b8;
+  color: #93a7c5;
   margin: 0;
 }
 
@@ -155,7 +155,7 @@ const emit = defineEmits<{
   justify-content: center;
   gap: 12px;
   padding: 40px;
-  color: #c8aa6e;
+  color: #55d3ff;
 }
 
 .history-empty {
@@ -171,26 +171,26 @@ const emit = defineEmits<{
   width: 64px;
   height: 64px;
   border-radius: 50%;
-  background: rgba(200, 170, 110, 0.1);
-  border: 1px solid rgba(200, 170, 110, 0.3);
+  background: rgba(112, 101, 247, 0.14);
+  border: 1px solid rgba(112, 134, 248, 0.34);
   display: flex;
   align-items: center;
   justify-content: center;
-  color: #c8aa6e;
+  color: #55d3ff;
   margin-bottom: 8px;
 }
 
 .history-empty h4 {
-  font-family: 'Beaufort for LOL', 'Rajdhani', sans-serif;
+  font-family: 'Rajdhani', 'Segoe UI', sans-serif;
   font-size: 18px;
-  color: #f0e6d2;
+  color: #f5f8ff;
   margin: 0;
 }
 
 .history-empty p {
   max-width: 480px;
   font-size: 13px;
-  color: #94a3b8;
+  color: #93a7c5;
   line-height: 1.5;
   margin: 0;
 }
@@ -207,8 +207,8 @@ const emit = defineEmits<{
   justify-content: space-between;
   gap: 16px;
   padding: 12px 16px;
-  background: rgba(10, 20, 32, 0.7);
-  border: 1px solid rgba(200, 170, 110, 0.2);
+  background: rgba(10, 21, 43, 0.78);
+  border: 1px solid rgba(112, 134, 248, 0.24);
   border-radius: 8px;
   position: relative;
   transition: all 0.15s ease;
@@ -236,8 +236,8 @@ const emit = defineEmits<{
 }
 
 .history-card:hover {
-  background: rgba(15, 30, 48, 0.85);
-  border-color: rgba(200, 170, 110, 0.4);
+  background: rgba(18, 34, 68, 0.88);
+  border-color: rgba(85, 211, 255, 0.45);
 }
 
 .card-left {
@@ -252,7 +252,7 @@ const emit = defineEmits<{
   align-self: flex-start;
   padding: 2px 8px;
   border-radius: 4px;
-  font-family: 'Beaufort for LOL', 'Rajdhani', sans-serif;
+  font-family: 'Rajdhani', 'Segoe UI', sans-serif;
   font-weight: 800;
   font-size: 11px;
   letter-spacing: 0.5px;
@@ -280,7 +280,7 @@ const emit = defineEmits<{
 
 .card-champion {
   font-weight: 700;
-  color: #f0e6d2;
+  color: #f5f8ff;
 }
 
 .card-dot {
@@ -324,7 +324,7 @@ const emit = defineEmits<{
 }
 
 .stat-value.highlight {
-  color: #f0e6d2;
+  color: #55d3ff;
 }
 
 .stat-deaths {
@@ -371,18 +371,19 @@ const emit = defineEmits<{
   align-items: center;
   justify-content: space-between;
   padding: 12px 20px;
-  border-top: 1px solid rgba(200, 170, 110, 0.2);
-  background: rgba(6, 13, 21, 0.95);
+  border-top: 1px solid rgba(112, 134, 248, 0.22);
+  background: rgba(5, 11, 25, 0.95);
 }
 
 .history-count-text {
   font-size: 11px;
-  color: #94a3b8;
+  color: #93a7c5;
 }
 
 .history-count-text code {
-  color: #c8aa6e;
-  background: rgba(200, 170, 110, 0.1);
+  color: #b8e8ff;
+  background: rgba(112, 101, 247, 0.14);
+  border: 1px solid rgba(112, 134, 248, 0.25);
   padding: 2px 6px;
   border-radius: 4px;
 }

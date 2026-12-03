@@ -93,23 +93,23 @@ const { page, pageCount, start, end } = usePagination(
 </template>
 
 <style scoped>
-.tft-count { color: #aebbc8; font: 600 13px 'Rajdhani', sans-serif; }
-.tft-source-note { margin: 0 0 24px; padding: 12px 15px; border-left: 2px solid #c8aa6e; background: #12202c; color: #c4cfd7; line-height: 1.5; }
-.tft-filters { display: flex; flex-wrap: wrap; gap: 14px; padding: 18px; border: 1px solid #ffffff19; border-radius: 6px; background: #0c1824; }
-.tft-field { display: flex; flex: 1 1 250px; flex-direction: column; gap: 8px; color: #c5d0d8; font: 600 13px 'Rajdhani', sans-serif; }
+.tft-count { color: #9ab0ce; font: 600 13px 'Rajdhani', sans-serif; }
+.tft-source-note { margin: 0 0 24px; padding: 12px 15px; border-left: 2px solid #c084fc; background: #0c1730; color: #c4d3e8; line-height: 1.5; }
+.tft-filters { display: flex; flex-wrap: wrap; gap: 14px; padding: 18px; border: 1px solid rgba(192, 132, 252, 0.24); border-radius: 8px; background: #0a152b; }
+.tft-field { display: flex; flex: 1 1 250px; flex-direction: column; gap: 8px; color: #c4d3e8; font: 600 13px 'Rajdhani', sans-serif; }
 .tft-field--select { flex: 0 1 180px; }
-.tft-field input, .tft-field select { width: 100%; min-height: 42px; padding: 9px 12px; border: 1px solid #394957; border-radius: 4px; background: #07111b; color: #edf0f4; font: 14px 'Segoe UI', sans-serif; }
-.tft-field input::placeholder { color: #9caab5; }
+.tft-field input, .tft-field select { width: 100%; min-height: 42px; padding: 9px 12px; border: 1px solid rgba(192, 132, 252, 0.34); border-radius: 6px; background: #060e20; color: #eaf0fb; font: 14px 'Segoe UI', sans-serif; }
+.tft-field input::placeholder { color: #8da2c2; }
 .tft-count { margin: 22px 0 12px; }
 .tft-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(245px, 1fr)); gap: 12px; }
-.tft-card { --cost-color: #9daeb6; display: flex; align-items: center; gap: 14px; min-width: 0; min-height: 118px; padding: 10px; border: 1px solid #ffffff1c; border-radius: 7px; background: linear-gradient(125deg, #1b2e3f, #0a1724); color: #f0f2f2; text-decoration: none; transition: border-color .2s, transform .2s; }
-.tft-card[data-cost="2"] { --cost-color: #5dc796; } .tft-card[data-cost="3"] { --cost-color: #5ca9e8; } .tft-card[data-cost="4"] { --cost-color: #c483e1; } .tft-card[data-cost="5"] { --cost-color: #e6bd69; }
+.tft-card { --cost-color: #a5b4fc; display: flex; align-items: center; gap: 14px; min-width: 0; min-height: 118px; padding: 10px; border: 1px solid rgba(192, 132, 252, 0.22); border-radius: 8px; background: linear-gradient(125deg, #121e3f, #071024); color: #f5f8ff; text-decoration: none; transition: border-color .2s, transform .2s; }
+.tft-card[data-cost="2"] { --cost-color: #34d399; } .tft-card[data-cost="3"] { --cost-color: #55d3ff; } .tft-card[data-cost="4"] { --cost-color: #c084fc; } .tft-card[data-cost="5"] { --cost-color: #f0c05a; }
 .tft-card:hover, .tft-card:focus-visible { border-color: var(--cost-color); transform: translateY(-2px); }
-.tft-card__art { display: grid; place-items: center; overflow: hidden; width: 108px; height: 62px; flex: 0 0 108px; border: 1px solid var(--cost-color); border-radius: 5px; background: #101b28; }
+.tft-card__art { display: grid; place-items: center; overflow: hidden; width: 108px; height: 62px; flex: 0 0 108px; border: 1px solid var(--cost-color); border-radius: 5px; background: #060e20; }
 .tft-card__art img { width: 100%; height: 100%; object-fit: contain; }
 .tft-card > span:not(.tft-card__art):not(.tft-arrow) { display: flex; flex: 1; min-width: 0; flex-direction: column; gap: 7px; }
-.tft-card strong { color: #f2f2ef; font: 700 20px/1.1 'Rajdhani', sans-serif; }
-.tft-card small { color: #c0cbd3; line-height: 1.4; }
+.tft-card strong { color: #f5f8ff; font: 700 20px/1.1 'Rajdhani', sans-serif; }
+.tft-card small { color: #b8c9e2; line-height: 1.4; }
 .tft-arrow { color: var(--cost-color); }
 @media (prefers-reduced-motion: reduce) { .tft-card { transition: none; } .tft-card:hover, .tft-card:focus-visible { transform: none; } }
 @media (max-width: 600px) { .tft-field--select { flex: 1 1 140px; } .tft-grid { grid-template-columns: 1fr; } }

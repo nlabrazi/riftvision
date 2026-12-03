@@ -25,8 +25,8 @@ export const gameLandings: Record<GameLandingId, GameLanding> = {
     tagline: 'La Faille, mieux comprise.',
     description:
       'Retrouvez les informations essentielles pour préparer vos parties et le compagnon RiftVision pour les suivre en direct.',
-    accent: '#d9bc7b',
-    accentSoft: '#5c4a27',
+    accent: '#55d3ff',
+    accentSoft: '#22386e',
     image: '/assets/images/league-ahri-splash.jpg',
     imagePosition: 'center 28%',
     video: '/assets/videos/league.mp4',
