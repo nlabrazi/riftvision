@@ -355,9 +355,9 @@ function championLabel(player: RiotPlayer) {
 
 <style scoped>
 .tactical-map {
-  --blue: #5ad6e0;
-  --red: #ee8396;
-  --map-gold: #c5ab73;
+  --blue: #38bdf8;
+  --red: #f43f5e;
+  --map-gold: #55d3ff;
   position: relative;
   isolation: isolate;
   container-type: inline-size;
@@ -371,7 +371,7 @@ function championLabel(player: RiotPlayer) {
 .map-background { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; opacity: .78; filter: saturate(.48) brightness(.67); pointer-events: none; }
 .map-texture { position: absolute; inset: 0; pointer-events: none; background: radial-gradient(ellipse at center, transparent 32%, #050e16a6 100%), linear-gradient(#6aa6a509 1px, transparent 1px), linear-gradient(90deg, #6aa6a509 1px, transparent 1px); background-size: auto, 20% 20%, 20% 20%; box-shadow: inset 0 0 45px #04101980; }
 .map-coordinates { position: absolute; inset: 9px 9% auto; display: flex; justify-content: space-between; font: 9px monospace; color: #b7c4c440; }
-.map-demo { position: absolute; top: 13px; right: 13px; color: #c5ab73; background: #101719df; border: 1px solid #c5ab7340; border-radius: 4px; padding: 3px 6px; font-size: 9px; letter-spacing: .1em; text-transform: uppercase; }
+.map-demo { position: absolute; top: 13px; right: 13px; color: #d8b4fe; background: rgba(12, 16, 40, 0.9); border: 1px solid rgba(168, 85, 247, 0.45); border-radius: 5px; padding: 3px 6px; font-size: 9px; letter-spacing: .1em; text-transform: uppercase; }
 .team-blue { --team-color: var(--blue); }
 .team-red { --team-color: var(--red); }
 .map-nexus, .map-objective, .map-turret, .champion-pin, .map-event { position: absolute; transform: translate(-50%, -50%); }
@@ -392,7 +392,7 @@ function championLabel(player: RiotPlayer) {
 .champion-pin { z-index: 4; width: clamp(25px, 5.8cqw, 43px); aspect-ratio: 1; border: 0; border-radius: 50%; padding: 0; background: none; color: var(--team-color); cursor: pointer; transition: filter .18s, box-shadow .18s; outline-offset: 4px; }
 .champion-portrait { display: block; width: 100%; height: 100%; overflow: hidden; border: 2px solid var(--team-color); border-radius: 50%; background: #10212c; box-shadow: 0 2px 8px #000c; }
 .champion-portrait img { width: 100%; height: 100%; object-fit: cover; }
-.champion-pin:hover, .champion-pin:focus-visible, .champion-pin.is-selected { z-index: 6; outline: 2px solid #e6d5a9; }
+.champion-pin:hover, .champion-pin:focus-visible, .champion-pin.is-selected { z-index: 6; outline: 2px solid #55d3ff; }
 .champion-pin.is-dead .champion-portrait { border-color: #6b7280; }
 .champion-pin.is-dead img { filter: grayscale(1) brightness(.45); }
 .respawn-timer { position: absolute; inset: 0; display: grid; place-items: center; color: #fff; font-size: clamp(9px, 1.8cqw, 13px); font-weight: 700; text-shadow: 0 1px 4px #000; }
@@ -411,7 +411,7 @@ function championLabel(player: RiotPlayer) {
 .event-align-below .event-label { bottom: auto; top: clamp(25px, 6cqw, 43px); }
 .map-event--selected { z-index: 7; }
 .map-event--selected .event-ring { animation: none; border-style: dashed; box-shadow: none; }
-.champion-details { position: absolute; left: 13px; bottom: 47px; z-index: 12; width: min(253px, calc(100% - 26px)); padding: 13px; border: 1px solid #ad966240; border-radius: 9px; background: #0a1723f5; box-shadow: 0 8px 28px #0008; backdrop-filter: blur(12px); }
+.champion-details { position: absolute; left: 13px; bottom: 47px; z-index: 12; width: min(253px, calc(100% - 26px)); padding: 13px; border: 1px solid rgba(112, 134, 248, 0.42); border-radius: 9px; background: rgba(8, 17, 36, 0.96); box-shadow: 0 8px 28px rgba(0, 4, 16, 0.72); backdrop-filter: blur(12px); }
 .details-heading { display: flex; gap: 9px; align-items: center; }
 .details-heading > img { width: 32px; height: 32px; border-radius: 6px; border: 1px solid #697780; }
 .details-heading > div { flex: 1; display: flex; flex-direction: column; gap: 1px; }
@@ -419,7 +419,7 @@ function championLabel(player: RiotPlayer) {
 .details-heading span { font-size: 10px; color: #9eacba; }
 .details-close { display: grid; place-items: center; align-self: flex-start; width: 27px; height: 27px; padding: 0; border: 1px solid #ffffff12; border-radius: 5px; color: #aab6c0; background: #ffffff05; cursor: pointer; }
 .details-close:hover { color: #fff; background: #ffffff10; }
-.details-close:focus-visible { outline: 2px solid #c5ab73; outline-offset: 2px; }
+.details-close:focus-visible { outline: 2px solid #55d3ff; outline-offset: 2px; }
 .details-stats { display: flex; justify-content: space-between; gap: 14px; margin: 12px 0 0; padding-top: 9px; border-top: 1px solid #ffffff0c; }
 .details-stats dt { font-size: 8px; text-transform: uppercase; letter-spacing: .08em; color: #8f9dad; }
 .details-stats dd { margin: 4px 0 0; font-size: 12px; font-variant-numeric: tabular-nums; }
@@ -427,8 +427,8 @@ function championLabel(player: RiotPlayer) {
 .text-alive { color: var(--blue); }
 .map-position-note { position: absolute; left: 12px; bottom: 11px; display: flex; align-items: center; gap: 6px; max-width: calc(100% - 24px); padding: 6px 8px; border: 1px solid #ffffff0a; border-radius: 5px; background: #08121beb; color: #a5b3bd; font-size: clamp(8px, 1.65cqw, 11px); pointer-events: none; }
 .map-position-note svg { color: var(--map-gold); flex: none; }
-.map-unlocated-event { position: absolute; z-index: 12; top: 34px; left: 12px; right: 12px; display: grid; gap: 4px; padding: 10px 12px; border: 1px solid #c8aa6e40; border-radius: 4px; background: #0a1723f5; font-size: 11px; color: #b6c3ce; }
-.map-unlocated-event strong { color: #ddc99f; font-family: 'Rajdhani', sans-serif; font-size: 13px; }
+.map-unlocated-event { position: absolute; z-index: 12; top: 34px; left: 12px; right: 12px; display: grid; gap: 4px; padding: 10px 12px; border: 1px solid rgba(112, 134, 248, 0.4); border-radius: 6px; background: rgba(8, 17, 36, 0.96); font-size: 11px; color: #bfd0e8; }
+.map-unlocated-event strong { color: #7dd3fc; font-family: 'Rajdhani', sans-serif; font-size: 13px; }
 .map-details-enter-active, .map-details-leave-active { transition: opacity .15s, transform .15s; }
 .map-details-enter-from, .map-details-leave-to { opacity: 0; transform: translateY(5px); }
 @keyframes event-pulse { 0% { opacity: .95; transform: translate(-50%, -50%) scale(.72); } 75%, 100% { opacity: .2; transform: translate(-50%, -50%) scale(1.15); } }

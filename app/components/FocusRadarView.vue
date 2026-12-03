@@ -193,12 +193,12 @@ onUnmounted(() => {
   font-size: 9px;
   padding-left: 12px;
   margin-left: 5px;
-  border-left: 1px solid #c8aa6e25;
+  border-left: 1px solid rgba(112, 134, 248, 0.3);
 }
 
 .paused-label {
-  color: #d4b77b;
-  font: 500 12px 'Rajdhani', sans-serif;
+  color: #a5b4fc;
+  font: 600 12px 'Rajdhani', sans-serif;
 }
 
 .radar-content {
@@ -219,9 +219,9 @@ onUnmounted(() => {
   min-height: 0;
   display: grid;
   place-items: center;
-  background: radial-gradient(ellipse at center, #152835 0%, #09141e 65%, #07111b 100%);
-  border: 1px solid #c8aa6e22;
-  border-radius: 4px;
+  background: radial-gradient(ellipse at center, #112145 0%, #071024 66%, #040a18 100%);
+  border: 1px solid rgba(112, 134, 248, 0.28);
+  border-radius: 8px;
   overflow: hidden;
   container-type: size;
 }
@@ -231,7 +231,7 @@ onUnmounted(() => {
   inset: 0;
   pointer-events: none;
   opacity: 0.25;
-  background-image: linear-gradient(#91adbb15 1px, transparent 1px), linear-gradient(90deg, #91adbb15 1px, transparent 1px);
+  background-image: linear-gradient(rgba(112, 134, 248, 0.16) 1px, transparent 1px), linear-gradient(90deg, rgba(112, 134, 248, 0.16) 1px, transparent 1px);
   background-size: 48px 48px;
 }
 
@@ -275,23 +275,23 @@ onUnmounted(() => {
 .alert-idle-symbol {
   width: 46px;
   height: 46px;
-  border: 1px solid #c8aa6e35;
-  color: #a78f5e;
+  border: 1px solid rgba(85, 211, 255, 0.38);
+  color: #55d3ff;
   display: grid;
   place-items: center;
   border-radius: 50%;
-  background: #c8aa6e06;
+  background: rgba(85, 211, 255, 0.08);
   margin-bottom: 12px;
 }
 
 .alert-idle strong {
   font: 600 16px 'Rajdhani', sans-serif;
-  color: #ccd5df;
+  color: #e2ecfb;
 }
 
 .alert-idle p {
   font-size: 11px;
-  color: #8999aa;
+  color: #8ea3c4;
   line-height: 1.7;
   margin-top: 4px;
   max-width: 220px;
@@ -315,7 +315,7 @@ onUnmounted(() => {
   width: 20px;
   height: 20px;
   pointer-events: none;
-  border-color: #a28b58;
+  border-color: rgba(85, 211, 255, 0.6);
 }
 
 .map-corner--tl {
@@ -344,7 +344,7 @@ onUnmounted(() => {
   display: flex;
   align-items: center;
   gap: 7px;
-  color: #8394a5;
+  color: #8499b8;
   font: 500 11px 'Rajdhani', sans-serif;
 }
 
@@ -353,8 +353,8 @@ onUnmounted(() => {
   align-items: center;
   gap: 8px;
   min-width: 0;
-  color: #bda77b;
-  font: 500 12px 'Rajdhani', sans-serif;
+  color: #7dd3fc;
+  font: 600 12px 'Rajdhani', sans-serif;
 }
 
 .radar-selection>span {
@@ -370,7 +370,7 @@ onUnmounted(() => {
 }
 
 .fullscreen-error {
-  color: #e6b974;
+  color: #fbbf24;
   font-size: 12px;
 }
 
@@ -378,7 +378,7 @@ onUnmounted(() => {
   height: 100dvh;
   min-height: 0;
   padding: 16px 24px;
-  background: #060e18;
+  background: #040a18;
 }
 
 @media (max-width: 1150px) {

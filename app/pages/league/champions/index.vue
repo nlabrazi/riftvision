@@ -97,21 +97,21 @@ const { page, pageCount, start, end } = usePagination(
 </template>
 
 <style scoped>
-.champion-count { color: #aebbc8; font: 600 13px 'Rajdhani', sans-serif; }
-.champion-filters { display: flex; flex-wrap: wrap; gap: 14px; padding: 18px; border: 1px solid #ffffff19; border-radius: 6px; background: #0c1824; }
-.champion-field { display: flex; flex: 1 1 250px; flex-direction: column; gap: 8px; color: #c5d0d8; font: 600 13px 'Rajdhani', sans-serif; }
+.champion-count { color: #9ab0ce; font: 600 13px 'Rajdhani', sans-serif; }
+.champion-filters { display: flex; flex-wrap: wrap; gap: 14px; padding: 18px; border: 1px solid rgba(112, 134, 248, 0.24); border-radius: 8px; background: #0a152b; }
+.champion-field { display: flex; flex: 1 1 250px; flex-direction: column; gap: 8px; color: #c4d3e8; font: 600 13px 'Rajdhani', sans-serif; }
 .champion-field--role { flex: 0 1 230px; }
-.champion-field input, .champion-field select { width: 100%; min-height: 42px; padding: 9px 12px; border: 1px solid #394957; border-radius: 4px; background: #07111b; color: #edf0f4; font: 14px 'Segoe UI', sans-serif; }
-.champion-field input::placeholder { color: #9caab5; }
+.champion-field input, .champion-field select { width: 100%; min-height: 42px; padding: 9px 12px; border: 1px solid rgba(112, 134, 248, 0.34); border-radius: 6px; background: #060e20; color: #eaf0fb; font: 14px 'Segoe UI', sans-serif; }
+.champion-field input::placeholder { color: #8da2c2; }
 .champion-count { margin: 22px 0 12px; }
 .champion-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); gap: 14px; }
-.champion-card { position: relative; display: flex; align-items: end; min-height: 230px; aspect-ratio: 3 / 4; overflow: hidden; border: 1px solid #ffffff24; border-radius: 6px; background: #101d2a; color: #f4f4f1; text-decoration: none; }
+.champion-card { position: relative; display: flex; align-items: end; min-height: 230px; aspect-ratio: 3 / 4; overflow: hidden; border: 1px solid rgba(112, 134, 248, 0.24); border-radius: 8px; background: #0a152b; color: #f5f8ff; text-decoration: none; }
 .champion-card img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; transition: transform 350ms ease; }
-.champion-card::after { content: ''; position: absolute; inset: 30% 0 0; background: linear-gradient(transparent, #050b13f5); }
+.champion-card::after { content: ''; position: absolute; inset: 30% 0 0; background: linear-gradient(transparent, #040a18f5); }
 .champion-card__copy { position: relative; z-index: 1; display: flex; flex-direction: column; gap: 3px; width: 100%; padding: 16px 12px; }
 .champion-card__copy strong { font: 700 20px/1.1 'Rajdhani', sans-serif; }
-.champion-card__copy span { color: #d0d7dc; font-size: 12px; line-height: 1.3; }
-.champion-card:hover, .champion-card:focus-visible { border-color: #c8aa6e; }
+.champion-card__copy span { color: #c4d3e8; font-size: 12px; line-height: 1.3; }
+.champion-card:hover, .champion-card:focus-visible { border-color: #55d3ff; }
 @media (prefers-reduced-motion: no-preference) { .champion-card:hover img, .champion-card:focus-visible img { transform: scale(1.05); } }
 @media (prefers-reduced-motion: reduce) { .champion-card img { transition: none; } }
 @media (max-width: 600px) { .champion-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; } .champion-field--role { flex: 1 1 200px; } }

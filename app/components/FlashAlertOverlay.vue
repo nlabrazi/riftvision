@@ -183,16 +183,16 @@ const categoryLabel = computed(() => {
   overflow: hidden;
   border: 1px solid color-mix(in srgb, var(--alert-accent) 45%, transparent);
   border-left: 3px solid var(--alert-accent);
-  border-radius: 5px;
-  background: linear-gradient(110deg, color-mix(in srgb, var(--alert-accent) 9%, #0c1723), #0c1723);
+  border-radius: 6px;
+  background: linear-gradient(110deg, color-mix(in srgb, var(--alert-accent) 10%, #09152b), #09152b);
   padding: 12px 14px 14px;
-  box-shadow: 0 8px 28px #0004;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.45);
   pointer-events: auto;
 }
 
 .flash-card--hud {
   pointer-events: none;
-  background: linear-gradient(110deg, color-mix(in srgb, var(--alert-accent) 18%, rgba(10, 18, 28, 0.95)), rgba(10, 18, 28, 0.95));
+  background: linear-gradient(110deg, color-mix(in srgb, var(--alert-accent) 18%, rgba(6, 13, 30, 0.95)), rgba(6, 13, 30, 0.95));
   box-shadow: 0 12px 36px rgba(0, 0, 0, 0.75), 0 0 24px color-mix(in srgb, var(--alert-accent) 30%, transparent);
   border-width: 1.5px;
   border-left-width: 4px;
@@ -233,9 +233,9 @@ const categoryLabel = computed(() => {
   height: 40px;
   flex-shrink: 0;
   position: relative;
-  border: 1px solid #c8aa6e45;
+  border: 1px solid rgba(112, 134, 248, 0.42);
   border-radius: 4px;
-  background: #0b121c;
+  background: #060e20;
 }
 
 .flash-avatar>img {
@@ -265,13 +265,13 @@ const categoryLabel = computed(() => {
 }
 
 .flash-copy h3 {
-  color: #f0e8d8;
+  color: #f5f8ff;
   font: 700 17px/1.2 'Rajdhani', sans-serif;
   overflow-wrap: anywhere;
 }
 
 .flash-copy p {
-  color: #aebaca;
+  color: #aebfd8;
   font-size: 11px;
   line-height: 1.55;
   margin-top: 7px;
@@ -281,7 +281,7 @@ const categoryLabel = computed(() => {
   display: flex;
   align-items: center;
   gap: 10px;
-  color: #8c9bad;
+  color: #8ca0c0;
   margin-top: 12px;
   font: 500 11px 'Rajdhani', sans-serif;
 }

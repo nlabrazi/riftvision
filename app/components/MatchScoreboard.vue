@@ -64,31 +64,31 @@ const goldLead = computed(() =>
 </template>
 
 <style scoped>
-.match-scoreboard { display: grid; grid-template-columns: 1fr minmax(170px, .8fr) 1fr; gap: 24px; align-items: center; padding: 20px 28px; position: relative; overflow: hidden; }
-.match-scoreboard::before { content: ''; position: absolute; inset: 0 0 auto; height: 1px; background: linear-gradient(90deg, #4ba9b9, transparent 40%, transparent 60%, #b15372); opacity: .7; }
-.score-team { --team-color: #69d7e7; min-width: 0; grid-column: 1; grid-row: 1; }
-.score-red { --team-color: #ef879e; grid-column: 3; }
+.match-scoreboard { display: grid; grid-template-columns: 1fr minmax(170px, .8fr) 1fr; gap: 24px; align-items: center; padding: 18px 28px; position: relative; overflow: hidden; }
+.match-scoreboard::before { content: ''; position: absolute; inset: 0 0 auto; height: 2px; background: linear-gradient(90deg, #38bdf8, #7065f7 48%, #f43f5e); opacity: .85; }
+.score-team { --team-color: #38bdf8; min-width: 0; grid-column: 1; grid-row: 1; }
+.score-red { --team-color: #f43f5e; grid-column: 3; }
 .team-summary { display: flex; align-items: center; gap: 16px; }
-.team-score { font-family: 'Rajdhani', sans-serif; font-size: 44px; font-weight: 600; line-height: 1; color: var(--team-color); font-variant-numeric: tabular-nums; }
-.team-identity h2 { margin: 0 0 5px; font-family: 'Cinzel', serif; font-size: 13px; font-weight: 600; color: var(--team-color); }
-.team-economy { display: flex; align-items: center; gap: 5px; font-family: 'Rajdhani', sans-serif; font-size: 12px; color: #8197a7; }
-.team-economy img { width: 13px; height: 13px; object-fit: contain; opacity: .85; }
-.team-economy strong { font-size: 16px; font-weight: 600; color: #d7c8a5; font-variant-numeric: tabular-nums; }
+.team-score { font-family: 'Rajdhani', sans-serif; font-size: 44px; font-weight: 700; line-height: 1; color: var(--team-color); font-variant-numeric: tabular-nums; }
+.team-identity h2 { margin: 0 0 5px; font-family: 'Rajdhani', sans-serif; font-size: 13px; line-height: 1.2; font-weight: 700; letter-spacing: .05em; text-transform: uppercase; color: var(--team-color); }
+.team-economy { display: flex; align-items: center; gap: 5px; font-family: 'Rajdhani', sans-serif; font-size: 12px; color: #8ea3c4; }
+.team-economy img { width: 13px; height: 13px; object-fit: contain; opacity: .9; }
+.team-economy strong { font-size: 16px; font-weight: 700; color: #f0c05a; font-variant-numeric: tabular-nums; }
 .team-objectives { display: flex; gap: 18px; align-items: center; margin-top: 14px; }
-.team-objectives > span { display: flex; align-items: center; gap: 5px; font-family: 'Rajdhani', sans-serif; font-size: 11px; color: #8197a7; }
-.team-objectives img { width: 13px; height: 13px; object-fit: contain; opacity: .75; }
-.team-objectives b { font-size: 14px; font-weight: 600; color: #cad5df; }
+.team-objectives > span { display: flex; align-items: center; gap: 5px; font-family: 'Rajdhani', sans-serif; font-size: 11px; color: #8ea3c4; }
+.team-objectives img { width: 13px; height: 13px; object-fit: contain; opacity: .82; }
+.team-objectives b { font-size: 14px; font-weight: 700; color: #e2ecfb; }
 .score-red .team-summary { flex-direction: row-reverse; text-align: right; }
 .score-red .team-economy, .score-red .team-objectives { justify-content: flex-end; }
 .match-center { grid-column: 2; grid-row: 1; display: flex; flex-direction: column; align-items: center; }
-.match-label { font-family: 'Rajdhani', sans-serif; font-size: 10px; color: #7e93a3; text-transform: uppercase; letter-spacing: .14em; }
-.match-time { margin-top: 2px; font-family: 'Rajdhani', sans-serif; font-size: 31px; font-weight: 600; line-height: 1.1; color: #e6e6df; letter-spacing: .04em; font-variant-numeric: tabular-nums; }
-.gold-lead { margin-top: 6px; font-family: 'Rajdhani', sans-serif; font-size: 12px; font-weight: 500; color: #a3b0b7; }
-.lead-blue { color: #72bdcd; }
-.lead-red { color: #d1899c; }
-.gold-balance { position: relative; height: 3px; width: min(100%, 180px); background: #b75972; border-radius: 2px; margin-top: 10px; overflow: hidden; }
-.gold-balance > span { display: block; height: 100%; background: #4daabb; transition: width .4s ease; }
-.gold-balance::after { content: ''; position: absolute; top: 0; left: 50%; width: 2px; height: 100%; background: #d9d3c5; }
+.match-label { font-family: 'Rajdhani', sans-serif; font-size: 10px; color: #8ca0c0; text-transform: uppercase; letter-spacing: .14em; }
+.match-time { margin-top: 2px; font-family: 'Rajdhani', sans-serif; font-size: 31px; font-weight: 700; line-height: 1.1; color: #f5f8ff; letter-spacing: .04em; font-variant-numeric: tabular-nums; }
+.gold-lead { margin-top: 6px; font-family: 'Rajdhani', sans-serif; font-size: 12px; font-weight: 600; color: #a8bbd6; }
+.lead-blue { color: #55d3ff; }
+.lead-red { color: #fb7185; }
+.gold-balance { position: relative; height: 3px; width: min(100%, 180px); background: #e11d48; border-radius: 999px; margin-top: 10px; overflow: hidden; }
+.gold-balance > span { display: block; height: 100%; background: linear-gradient(90deg, #38bdf8, #7065f7); transition: width .4s ease; }
+.gold-balance::after { content: ''; position: absolute; top: 0; left: 50%; width: 2px; height: 100%; background: #f5f8ff; }
 .compact { padding: 12px 22px; }
 .compact .team-score { font-size: 36px; }
 .compact .team-objectives { margin-top: 7px; gap: 14px; }

@@ -441,12 +441,12 @@ onUnmounted(() => {
   align-items: center;
   gap: 8px;
   padding: 4px 12px;
-  background: rgba(6, 13, 21, 0.92);
-  border: 1px solid rgba(200, 170, 110, 0.4);
+  background: rgba(5, 11, 25, 0.94);
+  border: 1px solid rgba(112, 134, 248, 0.45);
   border-radius: 9999px;
   font: 600 11px/1.2 'Rajdhani', sans-serif;
-  color: #c8aa6e;
-  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.7);
+  color: #55d3ff;
+  box-shadow: 0 4px 18px rgba(0, 0, 0, 0.72), 0 0 14px rgba(112, 101, 247, 0.2);
   pointer-events: auto;
 }
 
@@ -459,16 +459,16 @@ onUnmounted(() => {
 }
 
 .rv-pill-text {
-  color: #e4e8ed;
+  color: #eaf0fb;
 }
 
 .rv-pill-action {
   display: inline-flex;
   align-items: center;
   gap: 4px;
-  background: rgba(200, 170, 110, 0.15);
-  border: 1px solid rgba(200, 170, 110, 0.4);
-  color: #f0e6d2;
+  background: rgba(112, 101, 247, 0.2);
+  border: 1px solid rgba(85, 211, 255, 0.42);
+  color: #f5f8ff;
   border-radius: 4px;
   padding: 2px 7px;
   font-size: 10px;
@@ -478,8 +478,8 @@ onUnmounted(() => {
 }
 
 .rv-pill-action:hover {
-  background: rgba(200, 170, 110, 0.35);
-  border-color: #f0e6d2;
+  background: rgba(85, 211, 255, 0.26);
+  border-color: #55d3ff;
 }
 
 /* Boîte de calibration Drag & Drop */
@@ -487,10 +487,10 @@ onUnmounted(() => {
   position: fixed;
   width: min(520px, calc(100vw - 32px));
   z-index: 10000;
-  background: rgba(6, 13, 21, 0.96);
-  border: 2px dashed #c8aa6e;
+  background: rgba(5, 11, 25, 0.96);
+  border: 2px dashed #55d3ff;
   border-radius: 10px;
-  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.85), 0 0 20px rgba(200, 170, 110, 0.3);
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.85), 0 0 24px rgba(85, 211, 255, 0.25);
   pointer-events: auto;
   user-select: none;
   overflow: hidden;
@@ -502,17 +502,17 @@ onUnmounted(() => {
   align-items: center;
   justify-content: space-between;
   padding: 8px 14px;
-  background: linear-gradient(90deg, rgba(200, 170, 110, 0.25), rgba(6, 13, 21, 0.6));
-  border-bottom: 1px solid rgba(200, 170, 110, 0.3);
+  background: linear-gradient(90deg, rgba(112, 101, 247, 0.28), rgba(5, 11, 25, 0.72));
+  border-bottom: 1px solid rgba(112, 134, 248, 0.34);
   cursor: grab;
-  color: #f0e6d2;
+  color: #f5f8ff;
   font-family: 'Rajdhani', sans-serif;
   font-weight: 700;
 }
 
 .rv-calibration-bar:active {
   cursor: grabbing;
-  background: linear-gradient(90deg, rgba(200, 170, 110, 0.4), rgba(6, 13, 21, 0.8));
+  background: linear-gradient(90deg, rgba(85, 211, 255, 0.34), rgba(112, 101, 247, 0.36));
 }
 
 .rv-bar-title {
@@ -522,20 +522,20 @@ onUnmounted(() => {
   font-size: 13px;
   letter-spacing: 0.5px;
   text-transform: uppercase;
-  color: #c8aa6e;
+  color: #55d3ff;
 }
 
 .rv-bar-coords {
   font-size: 11px;
-  color: #94a3b8;
+  color: #9bb0ce;
   font-family: monospace;
 }
 
 .rv-calibration-preview {
   padding: 12px 14px;
-  background: rgba(10, 20, 32, 0.7);
+  background: rgba(10, 21, 43, 0.78);
   margin: 10px;
-  border: 1px solid rgba(200, 170, 110, 0.2);
+  border: 1px solid rgba(112, 134, 248, 0.28);
   border-radius: 6px;
 }
 
@@ -560,16 +560,16 @@ onUnmounted(() => {
 }
 
 .rv-preview-title {
-  font-family: 'Beaufort for LOL', 'Rajdhani', sans-serif;
+  font-family: 'Rajdhani', 'Segoe UI', sans-serif;
   font-size: 14px;
   font-weight: 800;
-  color: #f0e6d2;
+  color: #f5f8ff;
   letter-spacing: 0.5px;
 }
 
 .rv-preview-sub {
   font-size: 12px;
-  color: #94a3b8;
+  color: #9bb0ce;
   margin-top: 2px;
 }
 
@@ -606,14 +606,14 @@ onUnmounted(() => {
 }
 
 .rv-calib-btn--save {
-  background: linear-gradient(135deg, #c8aa6e, #9b7e3f);
-  border: 1px solid #f0e6d2;
-  color: #060d15;
-  box-shadow: 0 2px 8px rgba(200, 170, 110, 0.4);
+  background: var(--rv-cta-gradient);
+  border: 1px solid rgba(85, 211, 255, 0.65);
+  color: #ffffff;
+  box-shadow: 0 4px 14px rgba(79, 70, 229, 0.42);
 }
 
 .rv-calib-btn--save:hover {
-  filter: brightness(1.15);
+  filter: brightness(1.12);
   transform: translateY(-1px);
 }
 

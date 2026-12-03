@@ -6,6 +6,10 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+### Changed
+
+- Align portal, companion dashboard, overlay HUD, and League/TFT encyclopedias with the obsidian cyan-indigo-violet artwork and drop the unused Cinzel Google Font
+
 ### Fixed
 
 - Supply the npmrc build secret when Docker Compose installs dependencies from GitHub Packages.
