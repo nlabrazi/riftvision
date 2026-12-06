@@ -1,4 +1,4 @@
-@Library('nabster-ci@staging') _
+@Library('nabster-ci') _
 
 standardNodePipeline(
     e2e: true,
