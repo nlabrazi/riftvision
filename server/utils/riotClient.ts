@@ -23,19 +23,26 @@ export function setMockMode(enabled: boolean): void {
   mockModeEnabled = enabled
 }
 
+const LOOPBACK_HOSTS = new Set(['127.0.0.1', 'localhost', '::1', '[::1]'])
+
+function isLoopbackHost(hostname: string): boolean {
+  return LOOPBACK_HOSTS.has(hostname.toLowerCase())
+}
+
 /**
- * Perform an HTTPS request to the local Riot Live Client Data API
- * with rejectUnauthorized: false to safely accept the local self-signed certificate.
+ * Perform an HTTPS request to the local Riot Live Client Data API.
+ * Self-signed TLS certificates are accepted only for local loopback targets.
  */
 export function riotRequest<T>(path: string, timeoutMs = 2000): Promise<T> {
   return new Promise((resolve, reject) => {
     try {
       const url = new URL(path, getRiotBaseUrl())
+      const rejectUnauthorized = !isLoopbackHost(url.hostname)
       const req = https.request(
         url,
         {
           method: 'GET',
-          rejectUnauthorized: false,
+          rejectUnauthorized,
           timeout: timeoutMs,
           headers: {
             Accept: 'application/json',

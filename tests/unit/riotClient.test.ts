@@ -128,6 +128,48 @@ describe('riotClient utility', () => {
     expect(getRiotBaseUrl()).toBe('https://192.168.1.50:2999')
   })
 
+  it('should disable TLS verification only for loopback hosts', async () => {
+    const localSpy = stubHttpsRequest({
+      kind: 'response',
+      statusCode: 200,
+      chunks: ['{"ok":true}'],
+    })
+    await riotRequest('/liveclientdata/test')
+    expect(localSpy).toHaveBeenCalledWith(
+      expect.any(URL),
+      expect.objectContaining({ rejectUnauthorized: false }),
+      expect.any(Function),
+    )
+
+    vi.restoreAllMocks()
+    process.env.LIVE_CLIENT_BASE_URL = 'https://localhost:2999'
+    const localhostSpy = stubHttpsRequest({
+      kind: 'response',
+      statusCode: 200,
+      chunks: ['{"ok":true}'],
+    })
+    await riotRequest('/liveclientdata/test')
+    expect(localhostSpy).toHaveBeenCalledWith(
+      expect.any(URL),
+      expect.objectContaining({ rejectUnauthorized: false }),
+      expect.any(Function),
+    )
+
+    vi.restoreAllMocks()
+    process.env.LIVE_CLIENT_BASE_URL = 'https://192.168.1.50:2999'
+    const remoteSpy = stubHttpsRequest({
+      kind: 'response',
+      statusCode: 200,
+      chunks: ['{"ok":true}'],
+    })
+    await riotRequest('/liveclientdata/test')
+    expect(remoteSpy).toHaveBeenCalledWith(
+      expect.any(URL),
+      expect.objectContaining({ rejectUnauthorized: true }),
+      expect.any(Function),
+    )
+  })
+
   it('should handle riotRequest JSON parsing errors, non-2xx statuses, timeouts and invalid URLs', async () => {
     stubHttpsRequest({ kind: 'response', statusCode: 200, chunks: ['{"ok":', 'true}'] })
     await expect(riotRequest<{ ok: boolean }>('/liveclientdata/test')).resolves.toEqual({
